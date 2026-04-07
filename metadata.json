@@ -1,0 +1,7 @@
+{
+  "name": "ScribeLens",
+  "description": "Snap a photo of handwritten notes in any language, transcribe them with Gemini AI, and save them directly to Google Drive.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
